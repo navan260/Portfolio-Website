@@ -7,8 +7,12 @@ export default function About() {
       <p className="text-lg text-gray-300 max-w-xl text-center mb-6">
         {profile.bio}
       </p>
-    <AboutComponent title="Skills" children={<SkillList skills={profile.skills} />} />
-    <AboutComponent title="Education" children={<EducationList education={profile.education} />} />
+      <AboutComponent title="Skills">
+        <SkillList skills={profile.skills} />
+      </AboutComponent>
+      <AboutComponent title="Education">
+        <EducationList education={profile.education} />
+      </AboutComponent>
     </main>
   );
 }
