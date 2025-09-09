@@ -1,0 +1,38 @@
+{
+  "name": "Navaneeth V",
+  "bio": "Computer Science engineering student with interests in machine learning, software development, and data structures & algorithms.",
+  "skills": ["JavaScript", "React", "Next.js", "CSS", "Tailwind", "Computer Vision"],
+  "projects": [
+    {
+      "title": "Project One",
+      "description": "Description of project.",
+      "link": "https://github.com/your/project"
+    }
+  ],
+  "contact": {
+    "email": "v.navneeth2006@email.com",
+    "linkedin": "https://linkedin.com/in/yourprofile"
+  },
+  "social": {
+    "github": "https://github.com/yourusername",
+    "twitter": "https://twitter.com/yourusername"
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "institution": "RV College of Engineering",
+      "year": "2024-2028"
+    },
+    {
+        "degree": "PUC",
+        "institution": "Sri Chaitanya PU College",
+        "year": "2022-2024"
+    },
+    {
+        "degree": "10th Standard",
+        "institution": "Standard Public School",
+        "year": "2022"
+    }
+  ],
+  "location": "Bangalore, India"
+}

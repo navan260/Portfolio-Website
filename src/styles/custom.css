@@ -1,0 +1,6 @@
+/* Custom styles for your portfolio. Use Tailwind for most styling. */
+.glassy{
+    background-color: rgba(30,41,59,0.9);
+    padding: 1em;
+    border-radius: 5%;
+}
